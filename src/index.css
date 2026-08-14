@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "locomotive-scroll/dist/locomotive-scroll.css";
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
@@ -38,8 +39,8 @@
   }
 }
 
+/* Native smooth-scroll removed — Locomotive Scroll hijacks and smooths scrolling. */
 html {
-  scroll-behavior: smooth;
   scroll-padding-top: 5rem;
 }
 

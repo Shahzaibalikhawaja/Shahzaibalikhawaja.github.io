@@ -1,4 +1,11 @@
 import { profile } from '../data/profile'
+import { scrollToSection } from '../lib/scroll'
+
+function scrollTo(id, e) {
+  e.preventDefault()
+  const ok = scrollToSection(id, -80)
+  if (!ok) document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+}
 
 function Hero() {
   return (
@@ -34,12 +41,14 @@ function Hero() {
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="#projects"
+              onClick={(e) => scrollTo('projects', e)}
               className="rounded-lg bg-accent px-5 py-3 font-semibold text-surface transition-colors hover:bg-accent-2"
             >
               View Projects
             </a>
             <a
               href="#contact"
+              onClick={(e) => scrollTo('contact', e)}
               className="rounded-lg border border-surface-3 px-5 py-3 font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
             >
               Get in Touch
