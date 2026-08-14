@@ -3,8 +3,7 @@ import { scrollToSection } from '../lib/scroll'
 
 function scrollTo(id, e) {
   e.preventDefault()
-  const ok = scrollToSection(id, -80)
-  if (!ok) document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
+  scrollToSection(id, -80)
 }
 
 function Hero() {

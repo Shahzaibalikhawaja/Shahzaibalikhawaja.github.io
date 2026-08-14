@@ -11,11 +11,7 @@ const navLinks = [
 
 function handleNav(e, href) {
   e.preventDefault()
-  const target = href.replace('#', '')
-  const ok = scrollToSection(target, -80)
-  if (!ok) {
-    document.getElementById(target)?.scrollIntoView({ behavior: 'smooth' })
-  }
+  scrollToSection(href.replace('#', ''), -80)
 }
 
 function Navbar() {
