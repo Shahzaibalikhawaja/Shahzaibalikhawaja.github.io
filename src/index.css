@@ -39,8 +39,9 @@
   }
 }
 
-/* Native smooth-scroll removed — Locomotive Scroll hijacks and smooths scrolling. */
+/* Smooth native scroll for anchor jumps/fallback (wheel momentum is handled by Locomotive). */
 html {
+  scroll-behavior: smooth;
   scroll-padding-top: 5rem;
 }
 
